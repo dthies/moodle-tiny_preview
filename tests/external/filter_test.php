@@ -17,6 +17,8 @@
 namespace tiny_preview\external;
 
 use advanced_testcase;
+use PHPUnit\Framework\Attributes\CoversClass;
+use PHPUnit\Framework\Attributes\Group;
 
 /**
  * Class filter_test
@@ -24,9 +26,9 @@ use advanced_testcase;
  * @package     tiny_preview
  * @copyright   2020 bdecent gmbh <https://bdecent.de>
  * @license     http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
- * @group tiny_preview
- * @covers \tiny_preview\external\filter
  */
+#[Group('tiny_preview')]
+#[CoversClass(filter::class)]
 final class filter_test extends advanced_testcase {
     /** @var stdClass */
     private $course;
